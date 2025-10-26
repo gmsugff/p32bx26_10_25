@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "H8fQ0ctSm+w=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\34qw3\\source\\repos\\p32bx_26_10_25\\p32bx_26_10_25\\1.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\34qw3\\.nuget\\packages\\system.codedom\\9.0.10\\system.codedom.9.0.10.nupkg.sha512",
+    "C:\\Users\\34qw3\\.nuget\\packages\\system.management\\9.0.10\\system.management.9.0.10.nupkg.sha512"
+  ],
+  "logs": []
+}
